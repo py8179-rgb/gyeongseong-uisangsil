@@ -1,22 +1,8 @@
-# ─────────────────────────────────────────────────────────────
-#  지금은 "미리보기" 상태입니다 — 검색엔진에 올라가지 않습니다.
-#
-#  대표님이 내용을 확인하시고 진짜 홈페이지로 공개할 때,
-#  아래 두 줄에서 앞의 # 을 지우고, 그 아래 Disallow 두 줄을 지우세요.
-#
-#  (바꿔야 할 것이 하나 더 있습니다: sitemap.xml 과 각 html 파일의
-#   example.com 을 실제 도메인으로)
-# ─────────────────────────────────────────────────────────────
-
-# User-agent: *
-# Allow: /
-
 User-agent: *
-Disallow: /
+Allow: /
 
 # 네이버 검색로봇
 User-agent: Yeti
-Disallow: /
+Allow: /
 
-# 내도메인: 아래 주소를 실제 도메인으로 바꿔주세요
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://py8179-rgb.github.io/gyeongseong-uisangsil/sitemap.xml
