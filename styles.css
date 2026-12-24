@@ -241,3 +241,15 @@ footer .wrap{padding-block:2.6rem 3.2rem}
 @media (max-width:600px){ .quick{grid-template-columns:1fr} }
 
 #lang{min-width:3.4rem; text-align:center}
+
+/* 보유 의상 — 가로로 넓은 특집 카드 */
+.coll article.feature{grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); align-items:stretch}
+.coll article.feature .plate{aspect-ratio:1/1; border-bottom:0; border-right:1px solid var(--gold-soft)}
+.coll article.feature .body{padding:1.8rem 2rem; align-self:center}
+.coll article.feature h3{font-size:1.35rem}
+.coll article.feature p{font-size:1rem}
+@media (max-width:860px){
+  .coll article.feature{grid-template-columns:1fr}
+  .coll article.feature .plate{aspect-ratio:4/5; border-right:0; border-bottom:1px solid var(--gold-soft)}
+  .coll article.feature .body{padding:1.1rem 1.2rem 1.3rem}
+}
