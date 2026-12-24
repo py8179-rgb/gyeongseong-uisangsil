@@ -29,8 +29,9 @@ img{max-width:100%; display:block}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--wine); outline-offset:3px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-html[lang="ko"] .en-t{display:none}
-html[lang="en"] .ko-t{display:none}
+html[lang="ko"] .en-t,html[lang="ko"] .zh-t{display:none}
+html[lang="en"] .ko-t,html[lang="en"] .zh-t{display:none}
+html[lang="zh"] .ko-t,html[lang="zh"] .en-t{display:none}
 
 .wrap{
   max-width:var(--col); margin-inline:auto;
@@ -238,3 +239,5 @@ footer .wrap{padding-block:2.6rem 3.2rem}
 .quick dt{font-size:.78rem; letter-spacing:.14em; color:var(--wine); margin-bottom:.3rem}
 .quick dd{margin:0; font-family:var(--kr); font-size:1.05rem; line-height:1.7}
 @media (max-width:600px){ .quick{grid-template-columns:1fr} }
+
+#lang{min-width:3.4rem; text-align:center}
